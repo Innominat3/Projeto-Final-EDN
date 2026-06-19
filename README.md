@@ -1,5 +1,5 @@
 # Projeto-Final-EDN
-Projeto para apresentação na quarta feira de uma biblioteca comunitária 
+Projeto para apresentação de um codigo para uma biblioteca comunitária 
 
 
 EXEMPLO DE USO (PASSO A PASSO)
